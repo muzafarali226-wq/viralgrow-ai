@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10172a">
+<title>ViralGrow AI — Puzzles N Luzzles</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1020;--panel:#151d32;--muted:#9aa8c2;--line:#293550;--green:#55e0a0;--blue:#7da8ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0,#1c3156 0,transparent 35%),var(--bg);color:#f5f7ff;font:16px system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:760px;margin:auto;padding:18px 15px 50px}header{display:flex;align-items:center;gap:12px;padding:10px 0 22px}.logo{width:48px;height:48px;border-radius:15px;background:linear-gradient(135deg,#6c8cff,#4be0a0);display:grid;place-items:center;color:#081323;font-weight:900;font-size:20px}.eyebrow{font-size:11px;letter-spacing:2px;color:#9eadd0;font-weight:800}h1{font-size:24px;margin:2px 0}h1 span{color:var(--green)}.pill{margin-left:auto;border:1px solid #315c51;color:var(--green);border-radius:30px;padding:6px 10px;font-size:12px}
+.hero,.panel,.stat{background:linear-gradient(145deg,#192641,#121a2d);border:1px solid var(--line);border-radius:20px}.hero{padding:23px;margin-bottom:14px}.hero h2{font-size:34px;line-height:1.08;margin:12px 0}.hero h2 em{color:var(--green);font-style:normal}.hero p{color:#bac6dc;line-height:1.55}.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{background:#263653;border-radius:20px;padding:7px 10px;font-size:12px;color:#dbe6fa}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:14px 0}.stat{padding:14px 10px}.stat strong{display:block;font-size:22px}.stat small{color:var(--muted);font-size:11px}
+.panel{padding:18px;margin:14px 0}.panel h3{margin:2px 0 14px;font-size:20px}.platform{display:flex;align-items:center;gap:11px;padding:11px 0;border-bottom:1px solid var(--line)}.platform:last-child{border:0}.ico{width:37px;height:37px;border-radius:12px;background:#263653;display:grid;place-items:center;font-size:18px}.platform b{display:block}.platform small{display:block;color:var(--muted);font-size:12px}.pending{margin-left:auto;color:#f2c879;font-size:11px}
+label{display:block;color:#dce5f7;font-size:13px;margin:13px 0 6px}input,textarea{width:100%;padding:12px;border:1px solid #394967;border-radius:11px;background:#0c1426;color:white;font:inherit;margin-top:6px}textarea{resize:vertical}.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.target{display:flex;justify-content:space-between;gap:8px;padding:12px;background:#1c3042;border-radius:12px;color:#bfead6;font-size:13px;margin:14px 0}.target small{color:#9eb6ae}.btn{width:100%;border:0;border-radius:12px;padding:14px;background:linear-gradient(90deg,#6e91ff,#55e0a0);color:#071323;font-weight:900;font-size:15px}
+.post{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}.post:last-child{border:0}.date{background:#263653;border-radius:11px;padding:8px 10px;text-align:center;min-width:48px}.date b{display:block;font-size:20px}.date small,.post small{color:var(--muted);font-size:11px}.postinfo{min-width:0;flex:1}.postinfo b{display:block;overflow-wrap:anywhere}.draft{font-size:11px;color:#f2c879;border:1px solid #685632;padding:5px 8px;border-radius:20px}
+.notice{display:flex;gap:10px;color:#c5d2e9;font-size:13px;line-height:1.5}.notice strong{color:white}.notice p{margin:5px 0}footer{text-align:center;color:#7787a5;font-size:11px;padding:15px}
+</style>
+</head>
+<body><main>
+<header><div class="logo">VG</div><div><div class="eyebrow">PUZZLES N LUZZLES</div><h1>ViralGrow <span>AI</span></h1></div><div class="pill">Planner</div></header>
+<section class="hero"><div class="eyebrow">YOUR GLOBAL VIDEO WORKSPACE</div><h2>Grow beyond<br><em>every border.</em></h2><p>Plan organic video content for a worldwide audience across your four social platforms.</p><div class="chips"><span>🌍 Worldwide audience</span><span>🇵🇰 Pakistan time (PKT)</span><span>Free-first setup</span></div></section>
+<div class="stats"><div class="stat"><strong id="count">3</strong><small>Planned posts</small></div><div class="stat"><strong>4</strong><small>Target platforms</small></div><div class="stat"><strong>3/day</strong><small>Posting goal</small></div></div>
+<section class="panel"><div class="eyebrow">DISTRIBUTION</div><h3>Your platforms</h3>
+<div class="platform"><div class="ico">▶</div><div><b>YouTube</b><small>Channel · Official YouTube API</small></div><span class="pending">Not connected</span></div>
+<div class="platform"><div class="ico">◎</div><div><b>Instagram</b><small>Creator account · Meta publishing API</small></div><span class="pending">Not connected</span></div>
+<div class="platform"><div class="ico">f</div><div><b>Facebook</b><small>Page · Meta Graph API</small></div><span class="pending">Not connected</span></div>
+<div class="platform"><div class="ico">♪</div><div><b>TikTok</b><small>Creator account · Content Posting API</small></div><span class="pending">Not connected</span></div>
+</section>
+<section class="panel"><div class="eyebrow">CONTENT PLANNER</div><h3>Schedule a video</h3>
+<form id="form"><label>Video title<input id="title" required placeholder="e.g. Find 7 hidden ducks"></label>
+<div class="two"><label>Publish date<input id="date" type="date" required></label><label>Time (PKT)<input id="time" type="time" value="12:00" required></label></div>
+<label>Caption and hashtags<textarea id="caption" rows="3">Can you find all the hidden ducks? 🦆 Comment your answer! Follow Puzzles N Luzzles for more challenges. #PuzzlesNLuzzles #HiddenDuck #PuzzleChallenge</textarea></label>
+<div class="target"><b>🌍 Audience: Worldwide</b><small>Pakistan time (UTC+5)</small></div><button class="btn" type="submit">＋ Add to schedule</button></form></section>
+<section class="panel"><div class="eyebrow">UP NEXT</div><h3>Scheduled drafts</h3><div id="posts"></div></section>
+<section class="panel notice"><div>🛡️</div><div><strong>Publishing status</strong><p id="status">Demo mode: posts are saved in this browser as drafts. No social accounts are connected yet.</p><p>Automatic publishing requires official platform approval, account authorization, secure server-side credentials and a scheduler. This planner does not guarantee views or followers.</p></div></section>
+<footer>ViralGrow AI · Version 1.0 · Built for Puzzles N Luzzles<br>Worldwide targeting does not guarantee global reach.</footer>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const today=new Date(); const localDate=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
+$('date').value=localDate;
+const starter=[
+{id:1,title:'Hidden Duck Challenge #1',date:localDate,time:'12:00',status:'Draft'},
+{id:2,title:'Can you find all the ducks?',date:localDate,time:'17:00',status:'Draft'},
+{id:3,title:'Only sharp eyes can spot them!',date:localDate,time:'21:00',status:'Draft'}
+];
+let posts;try{posts=JSON.parse(localStorage.getItem('vg-posts'))||starter}catch(e){posts=starter}
+function save(){localStorage.setItem('vg-posts',JSON.stringify(posts));render()}
+function render(){$('count').textContent=posts.length;$('posts').innerHTML='';posts.slice().sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time)).forEach(p=>{const d=document.createElement('div');d.className='post';const date=new Date(p.date+'T12:00:00');d.innerHTML='<div class="date"><b>'+date.getDate()+'</b><small>'+date.toLocaleDateString('en',{month:'short'})+'</small></div><div class="postinfo"><b></b><small></small></div><span class="draft">Draft</span>';d.querySelector('.postinfo b').textContent=p.title;d.querySelector('.postinfo small').textContent=p.time+' PKT · 4 platforms';$('posts').appendChild(d)})}
+$('form').addEventListener('submit',e=>{e.preventDefault();posts.push({id:Date.now(),title:$('title').value.trim(),date:$('date').value,time:$('time').value,status:'Draft'});save();$('title').value='';$('status').textContent='Draft added and saved on this device. It has not been published.'});
+render();
+</script></body></html>
